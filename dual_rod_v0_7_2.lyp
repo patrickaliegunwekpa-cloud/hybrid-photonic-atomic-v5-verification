@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<layer-properties>
+  <background-color>#000000</background-color>
+  <grid-color>#1e293b</grid-color>
+  <grid-visible>true</grid-visible>
+  <show-layer-names>true</show-layer-names>
+  <properties>
+    <name>1/0: LOGIC WG &amp; 9X9 GRID</name>
+    <source>1/0@1</source>
+    <frame-color>#38bdf8</frame-color>
+    <fill-color>#0284c7</fill-color>
+    <frame-brightness>0</frame-brightness>
+    <fill-brightness>0</fill-brightness>
+    <dither-pattern>I5</dither-pattern>
+    <line-style>I0</line-style>
+    <width>1</width>
+    <marked>false</marked>
+    <xfill>false</xfill>
+    <visible>true</visible>
+    <transparent>false</transparent>
+    <animation>0</animation>
+    <group-members />
+  </properties>
+  <properties>
+    <name>2/0: NONLINEAR (PPLN / GAP)</name>
+    <source>2/0@1</source>
+    <frame-color>#fb7185</frame-color>
+    <fill-color>#e11d48</fill-color>
+    <frame-brightness>0</frame-brightness>
+    <fill-brightness>0</fill-brightness>
+    <dither-pattern>I3</dither-pattern>
+    <line-style>I0</line-style>
+    <width>1</width>
+    <marked>false</marked>
+    <xfill>false</xfill>
+    <visible>true</visible>
+    <transparent>false</transparent>
+    <animation>0</animation>
+    <group-members />
+  </properties>
+  <properties>
+    <name>3/0: READOUT &amp; LOOPBACK</name>
+    <source>3/0@1</source>
+    <frame-color>#34d399</frame-color>
+    <fill-color>#059669</fill-color>
+    <frame-brightness>0</frame-brightness>
+    <fill-brightness>0</fill-brightness>
+    <dither-pattern>I6</dither-pattern>
+    <line-style>I0</line-style>
+    <width>1</width>
+    <marked>false</marked>
+    <xfill>false</xfill>
+    <visible>true</visible>
+    <transparent>false</transparent>
+    <animation>0</animation>
+    <group-members />
+  </properties>
+  <properties>
+    <name>4/0: METAL PADS &amp; TRACES</name>
+    <source>4/0@1</source>
+    <frame-color>#facc15</frame-color>
+    <fill-color>#ca8a04</fill-color>
+    <frame-brightness>0</frame-brightness>
+    <fill-brightness>0</fill-brightness>
+    <dither-pattern>I2</dither-pattern>
+    <line-style>I0</line-style>
+    <width>1</width>
+    <marked>false</marked>
+    <xfill>false</xfill>
+    <visible>true</visible>
+    <transparent>false</transparent>
+    <animation>0</animation>
+    <group-members />
+  </properties>
+  <properties>
+    <name>5/0: VIA ARRAYS</name>
+    <source>5/0@1</source>
+    <frame-color>#c084fc</frame-color>
+    <fill-color>#9333ea</fill-color>
+    <frame-brightness>0</frame-brightness>
+    <fill-brightness>0</fill-brightness>
+    <dither-pattern>I0</dither-pattern>
+    <line-style>I0</line-style>
+    <width>1</width>
+    <marked>false</marked>
+    <xfill>false</xfill>
+    <visible>true</visible>
+    <transparent>false</transparent>
+    <animation>0</animation>
+    <group-members />
+  </properties>
+  <properties>
+    <name>10/0: DIE FRAME &amp; LABELS</name>
+    <source>10/0@1</source>
+    <frame-color>#e2e8f0</frame-color>
+    <fill-color>#64748b</fill-color>
+    <frame-brightness>0</frame-brightness>
+    <fill-brightness>0</fill-brightness>
+    <dither-pattern>I7</dither-pattern>
+    <line-style>I0</line-style>
+    <width>1</width>
+    <marked>false</marked>
+    <xfill>false</xfill>
+    <visible>true</visible>
+    <transparent>false</transparent>
+    <animation>0</animation>
+    <group-members />
+  </properties>
+</layer-properties>
